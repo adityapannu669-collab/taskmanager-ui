@@ -1,16 +1,144 @@
-# React + Vite
+# Task Manager Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Overview
 
-Currently, two official plugins are available:
+Task Manager Frontend is a React-based user interface developed to interact with the Task Manager Backend APIs.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+The application allows users to register, log in, manage tasks, and securely access protected resources using JWT authentication.
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Features
 
-## Expanding the ESLint configuration
+### Authentication
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* User Registration
+* User Login
+* JWT Token Storage
+* Logout Functionality
+
+### Task Management
+
+* View Tasks
+* Create Tasks
+* Update Tasks
+* Delete Tasks
+
+### Dashboard
+
+* Protected Dashboard
+* Displays Tasks Retrieved from Backend APIs
+* Real-time Task Updates
+
+---
+
+## Tech Stack
+
+* React.js
+* Vite
+* Axios
+* React Router DOM
+* JavaScript
+* HTML
+* CSS
+
+---
+
+## Project Structure
+
+src
+
+* pages
+
+  * Login.jsx
+  * Register.jsx
+  * Dashboard.jsx
+
+* services
+
+  * api.js
+
+* components
+
+---
+
+## Pages
+
+### Login Page
+
+* User Authentication
+* JWT Token Storage
+
+### Register Page
+
+* New User Registration
+
+### Dashboard
+
+* View Tasks
+* Create Tasks
+* Update Tasks
+* Delete Tasks
+* Logout
+
+---
+
+## Backend Connection
+
+The frontend communicates with the Spring Boot backend through Axios.
+
+Backend Base URL:
+
+http://localhost:8080/api/v1
+
+---
+
+## Running the Application
+
+### Clone Repository
+
+git clone https://github.com/adityapannu669-collab/taskmanager-ui.git
+
+### Navigate to Project
+
+cd taskmanager-ui
+
+### Install Dependencies
+
+npm install
+
+### Start Application
+
+npm run dev
+
+Application will start on:
+
+http://localhost:5173
+
+---
+
+## Required Backend
+
+Make sure the backend server is running before starting the frontend.
+
+Backend Repository:
+
+https://github.com/adityapannu669-collab/taskmanager-backend
+
+---
+
+## Functionalities Demonstrated
+
+* JWT Authentication
+* Secure API Communication
+* CRUD Operations
+* Protected Dashboard Access
+* Frontend and Backend Integration
+
+---
+
+## Author
+
+Aditya Pannu
+
+B.Tech CSE Student
